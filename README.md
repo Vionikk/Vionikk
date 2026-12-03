@@ -1,7 +1,7 @@
-Python · Linux & Bash automation · IoT (Raspberry Pi, ESP32)
-RAN / Core Network · Self-hosted infrastructure · AI agent deployment
-Mechanics & 3D printing · Electronics & Devices development
-Master's in Computer Science, Taras Shevchenko National University of Kyiv
+- Python · Linux & Bash automation · IoT (Raspberry Pi, ESP32)
+- RAN / Core Network · Self-hosted infrastructure · AI agent deployment
+- Mechanics & 3D printing · Electronics & Devices development
+- Master's in Computer Science, Taras Shevchenko National University of Kyiv
 
 
 
