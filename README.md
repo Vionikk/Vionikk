@@ -1,6 +1,9 @@
-- 👋 Hi, I’m @Vionikk
-- 👀 I’m interested in C#(.Net), Python(TelegramAPI, Django), C/C++, Swift(SwiftUI)
-- 🌱 I’m currently learning Assembly Language and C (BareMetal)
+Python · Linux & Bash automation · IoT (Raspberry Pi, ESP32)
+RAN / Core Network · Self-hosted infrastructure · AI agent deployment
+Mechanics & 3D printing · Electronics & Devices development
+Master's in Computer Science, Taras Shevchenko National University of Kyiv
+
+
 
 <!---
 Vionikk/Vionikk is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
